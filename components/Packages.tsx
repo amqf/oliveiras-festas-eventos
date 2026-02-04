@@ -79,7 +79,7 @@ const Packages: React.FC = () => {
               </ul>
 
               <a
-                href={`https://wa.me/5511999999999?text=Olá! Gostaria de saber mais sobre o pacote ${pkg.name}.`}
+                href={`https://wa.me/5514991648057?text=Olá! Gostaria de saber mais sobre o pacote ${pkg.name}.`}
                 className={`w-full py-3 rounded-lg text-center font-bold transition-colors ${
                   pkg.popular
                     ? 'bg-emerald-800 text-white hover:bg-emerald-900'

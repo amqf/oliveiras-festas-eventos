@@ -26,7 +26,7 @@ const Hero: React.FC = () => {
         </p>
 
         <a
-          href="https://wa.me/5511999999999?text=Olá! Gostaria de planejar meu evento com a Fernanda Oliveira Buffet."
+          href="https://wa.me/5514991648057?text=Olá! Gostaria de planejar meu evento com a Fernanda Oliveira Buffet."
           className="inline-flex items-center gap-3 bg-green-600 text-white px-8 py-4 rounded-full text-lg font-bold hover:bg-green-700 transition-all transform hover:-translate-y-1 shadow-xl hover:shadow-2xl border-2 border-transparent hover:border-green-400"
         >
           <MessageCircle size={24} />

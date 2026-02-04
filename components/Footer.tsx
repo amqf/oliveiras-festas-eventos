@@ -13,19 +13,19 @@ const Footer: React.FC = () => {
           </h2>
           <div className="flex flex-col md:flex-row justify-center gap-4">
             <a 
-              href="https://wa.me/5511999999999?text=Olá, quero um orçamento para buffet completo."
+              href="https://wa.me/5514991648057?text=Olá, quero um orçamento para buffet completo."
               className="bg-gold-500 text-emerald-900 px-6 py-4 rounded-xl font-bold hover:bg-gold-400 transition-colors shadow-lg"
             >
               Quero buffet volante completo
             </a>
             <a 
-              href="https://wa.me/5511999999999?text=Olá, quero contratar apenas a equipe."
+              href="https://wa.me/5514991648057?text=Olá, quero contratar apenas a equipe."
               className="bg-white text-emerald-900 px-6 py-4 rounded-xl font-bold hover:bg-stone-100 transition-colors shadow-lg"
             >
               Quero apenas a equipe
             </a>
             <a 
-              href="https://wa.me/5511999999999?text=Olá, preciso de ajuda para escolher o melhor pacote."
+              href="https://wa.me/5514991648057?text=Olá, preciso de ajuda para escolher o melhor pacote."
               className="border-2 border-white text-white px-6 py-4 rounded-xl font-bold hover:bg-emerald-900 transition-colors"
             >
               Preciso de ajuda para escolher

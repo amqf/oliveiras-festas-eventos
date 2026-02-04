@@ -36,7 +36,7 @@ const Navbar: React.FC = () => {
               </a>
             ))}
             <a 
-                href="https://wa.me/5511999999999"
+                href="https://wa.me/5514991648057"
                 className="bg-emerald-800 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-emerald-900 transition-colors shadow-lg"
             >
                 Orçamento
@@ -69,7 +69,7 @@ const Navbar: React.FC = () => {
               </a>
             ))}
              <a 
-                href="https://wa.me/5511999999999"
+                href="https://wa.me/5514991648057"
                 className="block text-center mt-4 bg-emerald-800 text-white px-3 py-3 rounded-md text-base font-bold hover:bg-emerald-900"
             >
                 Pedir Orçamento
